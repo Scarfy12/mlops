@@ -1,0 +1,2 @@
+Flask    # To Create Flask App
+pytest  # To perform unit testing
